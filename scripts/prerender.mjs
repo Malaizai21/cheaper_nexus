@@ -394,7 +394,7 @@ const staticPages = [
 
 <h2>What each package includes 套餐包含什么</h2>
 <p>The <strong>First Trial Package (RM888)</strong> covers one short video — filming, editing, script and copywriting — plus two professional designs and a Meta Ads foundation setup for one page. Its original value is RM3,100, and it is limited to one use per company director so new clients can judge our standard before committing to anything ongoing. 首次体验套餐每间公司的负责人仅限使用一次。</p>
-<p>The <strong>Social Media Management Package (RM2,888/month)</strong> is the plan most clients run on. It combines two short videos, five professional designs plus IG feed layout, day-to-day management of one Facebook, Instagram, TikTok and Xiaohongshu page each, and Meta ads management and optimisation. Original value RM5,738. 这是选择最多的方案：内容、代运营、广告投放一体化。</p>
+<p>The <strong>Social Media Management Package (RM2,888/month)</strong> is the plan most clients run on. It combines one short video and one professional design a week — four and four a month — plus IG feed layout, day-to-day management of one Facebook, Instagram, TikTok and Xiaohongshu page each, and Meta ads management and optimisation. Original value RM7,188. 这是选择最多的方案：内容、代运营、广告投放一体化。</p>
 <p>The <strong>Full Business Growth Package (RM8,888 / 3 months)</strong> scales that up to six short videos and eighteen professional designs, and widens management to Facebook, Instagram, TikTok, Xiaohongshu, Google Business Profile, Waze, Telegram and Lemon8, with Meta ads management throughout. Original value RM10,888.</p>
 
 <h2>Standalone services 独立服务</h2>
@@ -432,14 +432,14 @@ const staticPages = [
           price: '2888',
           priceCurrency: 'MYR',
           url: `${SITE_URL}/social-media-management`,
-          description: '2 short videos, 5 professional designs with IG feed layout, daily management of Facebook, Instagram, TikTok and Xiaohongshu, and Meta ads management. Ad spend not included.',
+          description: 'One short video and one professional design a week (4 and 4 a month) with IG feed layout, daily management of Facebook, Instagram, TikTok and Xiaohongshu, and Meta ads management. Ad spend not included.',
         },
       },
       {
         '@context': 'https://schema.org',
         '@type': 'FAQPage',
         mainEntity: [
-          ['How much does social media management cost in Malaysia?', 'The Cheaper Nexus Social Media Management Package is RM2,888 per month, covering 2 short videos, 5 designs, daily management of four platforms and Meta ads management. To see the production standard first, the First Trial Package is RM888, limited to one per company.'],
+          ['How much does social media management cost in Malaysia?', 'The Cheaper Nexus Social Media Management Package is RM2,888 per month, covering one short video and one design a week (4 and 4 a month), daily management of four platforms and Meta ads management. To see the production standard first, the First Trial Package is RM888, limited to one per company.'],
           ['Does the package price include ad spend?', 'No. The package covers our production and management work. Meta and TikTok ad spend is paid by you directly to the platform from your own ad account, at whatever budget you set.'],
           ['Which platforms do you manage?', 'One Facebook, Instagram, TikTok and Xiaohongshu account each as standard. The Full Business Growth Package (RM8,888 / 3 months) adds Google Business Profile, Waze, Telegram and Lemon8.'],
           ['What language is the content in?', 'Chinese, English or Bahasa Malaysia, depending on who you are selling to. Several clients run two language versions of the same campaign as separate ad sets.'],
@@ -482,7 +482,7 @@ const staticPages = [
 <p>Everything starts with a free 30-minute WhatsApp conversation about your business, your customers and your budget, in which we tell you which package fits or that none of them do. Script and design direction are agreed before filming starts, so a whole shoot day is never spent on the wrong idea. Filming, editing, design and copywriting are then handled by us. Content goes live, ads start, and we review the numbers monthly and adjust.</p>
 
 <h2>Price 价格</h2>
-<p>The <strong>Social Media Management Package is RM2,888 per month</strong>. It includes two short videos (script, filming, editing and copywriting), five professional designs plus IG feed layout, daily management of one Facebook, Instagram, TikTok and Xiaohongshu account each, and Meta ads management and optimisation.</p>
+<p>The <strong>Social Media Management Package is RM2,888 per month</strong>. It includes one short video a week and one professional design a week — four and four a month — covering script, filming, editing and copywriting, plus IG feed layout, daily management of one Facebook, Instagram, TikTok and Xiaohongshu account each, and Meta ads management and optimisation.</p>
 <p>Ad spend is not included — you pay the platform directly from your own ad account, at whatever budget you set. Model and influencer fees are also excluded. To see the production standard before committing to anything monthly, the <a href="/pricing">First Trial Package</a> is RM888, limited to one per company.</p>
 
 <h2>Common questions 常见问题</h2>
@@ -503,7 +503,7 @@ const staticPages = [
 <h2>Social media marketing packages 社媒营销套餐</h2>
 <ul>
 <li><strong>First Trial Package 首次体验套餐 — RM888 / month (one-time)</strong>. One short video including filming, editing, script and copywriting; two professional designs; Meta Ads foundation setup for one page. Original value RM3,100, a saving of RM2,212. Limited to one use per company director.</li>
-<li><strong>Social Media Management Package 社媒管理套餐 — RM2,888 / month</strong>. Two short videos; five professional designs plus IG feed; day-to-day management of one Facebook, Instagram, TikTok and Xiaohongshu page each; Meta ads management and optimisation. Original value RM5,738, a saving of RM2,850.</li>
+<li><strong>Social Media Management Package 社媒管理套餐 — RM2,888 / month</strong>. One short video and one professional design a week, four and four a month, plus IG feed; day-to-day management of one Facebook, Instagram, TikTok and Xiaohongshu page each; Meta ads management and optimisation. Original value RM7,188, a saving of RM4,300.</li>
 <li><strong>Full Business Growth Package 全面业务增长套餐 — RM8,888 / 3 months</strong>. Six short videos; eighteen professional designs plus IG feed; full-channel management across Facebook, Instagram, TikTok, Xiaohongshu, Google Business Profile, Waze, Telegram and Lemon8; Meta ads management and optimisation. Original value RM10,888, a saving of RM2,000.</li>
 </ul>
 
@@ -662,7 +662,7 @@ if (works.length) {
   const listPricing = `<h2>Pricing 价格</h2>
 <ul>
 <li><strong>First Trial Package 首次体验套餐 — RM888 / month (once per company)</strong>: 1 short video (filming + editing + script + copywriting), 2 professional designs, Meta Ads foundation setup (1 page). Original value RM3,100.</li>
-<li><strong>Social Media Management Package 社媒管理套餐 — RM2,888 / month</strong>: 2 short videos, 5 professional designs + IG feed, FB / IG / TikTok / XHS management (1 page each), Meta ads management &amp; optimisation. Original value RM5,738.</li>
+<li><strong>Social Media Management Package 社媒管理套餐 — RM2,888 / month</strong>: 1 short video and 1 professional design a week (4 and 4 a month) + IG feed, FB / IG / TikTok / XHS management (1 page each), Meta ads management &amp; optimisation. Original value RM7,188.</li>
 <li><strong>Full Business Growth Package 全面业务增长套餐 — RM8,888 / 3 months</strong>: 6 short videos, 18 professional designs + IG feed, full-channel management (FB / IG / TikTok / XHS / Google Business / Waze / Telegram / Lemon8), Meta ads management &amp; optimisation. Original value RM10,888.</li>
 <li><strong>Ala carte video 单点视频</strong>: RM800 per video, or 10 videos for RM5,000 (RM500 each).</li>
 <li><strong>Ala carte design 单点设计</strong>: RM150 per design, or 10 designs for RM800.</li>
@@ -782,7 +782,7 @@ ${listPricing}
           provider: { '@type': 'Organization', name: 'Cheaper Nexus', url: SITE_URL },
           itemListElement: [
             ['First Trial Package', '888', '1 short video; 2 professional designs; Meta Ads foundation setup (1 page)'],
-            ['Social Media Management Package', '2888', '2 short videos; 5 professional designs + IG feed; FB / IG / TikTok / XHS management; Meta ads management & optimisation'],
+            ['Social Media Management Package', '2888', '1 short video and 1 professional design a week (4 and 4 a month) + IG feed; FB / IG / TikTok / XHS management; Meta ads management & optimisation'],
             ['Full Business Growth Package', '8888', '6 short videos; 18 professional designs + IG feed; full-channel management; Meta ads management & optimisation'],
             ['10 Videos', '5000', 'Ten short videos produced in one shoot — RM500 per video'],
             ['1 Video', '800', 'Filming, editing, script and copywriting for one short video'],

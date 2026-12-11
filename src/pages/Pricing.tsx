@@ -34,11 +34,11 @@ const t: Record<Language, {
         { category: '原价值', value: 'RM3,100（省 RM2,212）' },
       ]},
       { name: '社媒管理套餐', tagline: '内容 + 代运营 + 广告一体化', features: [
-        { category: '视频内容', value: '2 支短视频' },
-        { category: '设计', value: '5 份专业设计 + IG Feed' },
+        { category: '视频内容', value: '每周 1 支（月 4 支）' },
+        { category: '设计', value: '每周 1 份（月 4 份）+ IG Feed' },
         { category: '社媒代运营', value: 'FB / IG / TikTok / 小红书（各 1 专页）' },
         { category: '广告管理', value: 'Meta 广告投放与优化' },
-        { category: '原价值', value: 'RM5,738（省 RM2,850）' },
+        { category: '原价值', value: 'RM7,188（省 RM4,300）' },
       ]},
       { name: '全面业务增长套餐', tagline: '规模化内容 + 全渠道代运营', features: [
         { category: '视频内容', value: '6 支短视频' },
@@ -70,11 +70,11 @@ const t: Record<Language, {
         { category: 'Original Value', value: 'RM3,100 (save RM2,212)' },
       ]},
       { name: 'Social Media Management Package', tagline: 'Content + Management + Ads Combined', features: [
-        { category: 'Video Content', value: '2 short videos' },
-        { category: 'Design', value: '5 professional designs + IG feed' },
+        { category: 'Video Content', value: '1 a week (4 a month)' },
+        { category: 'Design', value: '1 a week (4 a month) + IG feed' },
         { category: 'Social Media Management', value: 'FB / IG / TikTok / XHS (1 page each)' },
         { category: 'Ads Management', value: 'Meta ads management & optimisation' },
-        { category: 'Original Value', value: 'RM5,738 (save RM2,850)' },
+        { category: 'Original Value', value: 'RM7,188 (save RM4,300)' },
       ]},
       { name: 'Full Business Growth Package', tagline: 'Scaled Content + Full-Channel Management', features: [
         { category: 'Video Content', value: '6 short videos' },
@@ -106,11 +106,11 @@ const t: Record<Language, {
         { category: 'Nilai Asal', value: 'RM3,100 (jimat RM2,212)' },
       ]},
       { name: 'Pakej Pengurusan Media Sosial', tagline: 'Kandungan + Pengurusan + Iklan Bersepadu', features: [
-        { category: 'Kandungan Video', value: '2 video pendek' },
-        { category: 'Reka Bentuk', value: '5 reka bentuk profesional + IG feed' },
+        { category: 'Kandungan Video', value: '1 seminggu (4 sebulan)' },
+        { category: 'Reka Bentuk', value: '1 seminggu (4 sebulan) + IG feed' },
         { category: 'Pengurusan Media Sosial', value: 'FB / IG / TikTok / XHS (1 halaman setiap satu)' },
         { category: 'Pengurusan Iklan', value: 'Pengurusan & pengoptimuman iklan Meta' },
-        { category: 'Nilai Asal', value: 'RM5,738 (jimat RM2,850)' },
+        { category: 'Nilai Asal', value: 'RM7,188 (jimat RM4,300)' },
       ]},
       { name: 'Pakej Pertumbuhan Perniagaan Penuh', tagline: 'Kandungan Berskala + Pengurusan Penuh Saluran', features: [
         { category: 'Kandungan Video', value: '6 video pendek' },

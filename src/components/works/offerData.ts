@@ -125,12 +125,12 @@ export const offerT: Record<Language, {
         unit: '/ 月',
         tagline: '内容 + 代运营 + 广告一体化，最多客户选这个',
         features: [
-          '2 支短视频',
-          '5 份专业设计 + IG Feed',
+          '每周 1 支短视频（月 4 支）',
+          '每周 1 份专业设计（月 4 份）+ IG Feed',
           'FB / IG / TikTok / 小红书代运营（各 1 专页）',
           'Meta 广告投放与优化',
         ],
-        value: 'RM5,738（省 RM2,850）',
+        value: 'RM7,188（省 RM4,300）',
         popular: true,
       },
       {
@@ -223,12 +223,12 @@ export const offerT: Record<Language, {
         unit: '/ month',
         tagline: 'Content + management + ads in one — what most clients pick',
         features: [
-          '2 short videos',
-          '5 professional designs + IG feed',
+          '1 short video a week (4 a month)',
+          '1 professional design a week (4 a month) + IG feed',
           'FB / IG / TikTok / XHS management (1 page each)',
           'Meta ads management & optimisation',
         ],
-        value: 'RM5,738 (save RM2,850)',
+        value: 'RM7,188 (save RM4,300)',
         popular: true,
       },
       {
@@ -321,12 +321,12 @@ export const offerT: Record<Language, {
         unit: '/ bulan',
         tagline: 'Kandungan + pengurusan + iklan bersepadu — pilihan paling ramai',
         features: [
-          '2 video pendek',
-          '5 reka bentuk profesional + IG feed',
+          '1 video pendek seminggu (4 sebulan)',
+          '1 reka bentuk profesional seminggu (4 sebulan) + IG feed',
           'Pengurusan FB / IG / TikTok / XHS (1 halaman setiap satu)',
           'Pengurusan & pengoptimuman iklan Meta',
         ],
-        value: 'RM5,738 (jimat RM2,850)',
+        value: 'RM7,188 (jimat RM4,300)',
         popular: true,
       },
       {

@@ -45,8 +45,8 @@ const t: Record<Language, {
         title: '社媒管理套餐',
         subtitle: '体验套餐后的延续方案，内容制作 + 社媒代运营 + 广告一体化',
         description: '涵盖内容制作、多平台社媒代运营与广告投放优化的完整月费方案，帮您的品牌在 Facebook、Instagram、TikTok 和小红书持续曝光并稳定增长。',
-        includes: ['2 支短视频制作', '5 份专业设计 + IG Feed', 'FB / IG / TikTok / 小红书代运营（各 1 个专页）', 'Meta 广告投放与优化'],
-        note: '原价值 RM5,738。不含广告投放费用、模特/达人费用；可使用客户自备或我们提供的达人。',
+        includes: ['每周 1 支短视频制作（月 4 支）', '每周 1 份专业设计（月 4 份）+ IG Feed', 'FB / IG / TikTok / 小红书代运营（各 1 个专页）', 'Meta 广告投放与优化'],
+        note: '原价值 RM7,188。不含广告投放费用、模特/达人费用；可使用客户自备或我们提供的达人。',
         options: [
           { name: '社媒管理套餐', price: 'RM 2,888', unit: '/ 月' },
         ],
@@ -130,8 +130,8 @@ const t: Record<Language, {
         title: 'Social Media Management Package',
         subtitle: 'The natural follow-up after your trial — content, management & ads combined',
         description: 'A complete monthly plan combining content production, multi-platform social media management, and ad optimisation to keep your brand consistently visible and growing across Facebook, Instagram, TikTok, and Xiaohongshu.',
-        includes: ['2 short videos', '5 professional designs + IG feed', 'FB/IG/TikTok/XHS management (1 page each)', 'Meta ads management & optimisation'],
-        note: 'Original value RM5,738. Excludes ad spend and model/talent fees; use your own talent or ours.',
+        includes: ['1 short video a week (4 a month)', '1 professional design a week (4 a month) + IG feed', 'FB/IG/TikTok/XHS management (1 page each)', 'Meta ads management & optimisation'],
+        note: 'Original value RM7,188. Excludes ad spend and model/talent fees; use your own talent or ours.',
         options: [
           { name: 'Social Media Management Package', price: 'RM 2,888', unit: '/ month' },
         ],
@@ -215,8 +215,8 @@ const t: Record<Language, {
         title: 'Pakej Pengurusan Media Sosial',
         subtitle: 'Kesinambungan semula jadi selepas percubaan — kandungan, pengurusan & iklan digabungkan',
         description: 'Pelan bulanan lengkap menggabungkan penerbitan kandungan, pengurusan media sosial pelbagai platform, dan pengoptimuman iklan untuk memastikan jenama anda kelihatan konsisten dan berkembang di Facebook, Instagram, TikTok, dan Xiaohongshu.',
-        includes: ['2 video pendek', '5 reka bentuk profesional + IG feed', 'Pengurusan FB/IG/TikTok/XHS (1 halaman setiap satu)', 'Pengurusan & pengoptimuman iklan Meta'],
-        note: 'Nilai asal RM5,738. Tidak termasuk belanja iklan dan yuran model/bakat; guna bakat sendiri atau bakat kami.',
+        includes: ['1 video pendek seminggu (4 sebulan)', '1 reka bentuk profesional seminggu (4 sebulan) + IG feed', 'Pengurusan FB/IG/TikTok/XHS (1 halaman setiap satu)', 'Pengurusan & pengoptimuman iklan Meta'],
+        note: 'Nilai asal RM7,188. Tidak termasuk belanja iklan dan yuran model/bakat; guna bakat sendiri atau bakat kami.',
         options: [
           { name: 'Pakej Pengurusan Media Sosial', price: 'RM 2,888', unit: '/ bulan' },
         ],
