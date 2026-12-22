@@ -55,8 +55,8 @@ const t: Record<Language, {
         title: '全面业务增长套餐',
         subtitle: '社媒管理套餐后的进阶方案，规模化内容 + 全渠道代运营',
         description: '为已稳定合作的客户打造的规模化增长方案，大幅提升内容产出量并扩展至更多平台（Google 商家、Waze、Telegram、Lemon8），配合广告投放实现全面业务增长。',
-        includes: ['6 支短视频制作', '18 份专业设计 + IG Feed', '全渠道代运营（FB / IG / TikTok / 小红书 / Google 商家 / Waze / Telegram / Lemon8）', 'Meta 广告投放与优化'],
-        note: '原价值 RM10,888。不含广告投放费用、模特/达人费用。',
+        includes: ['每周 1 支短视频制作（3 个月 12 支）', '每周 2 份专业设计（3 个月 24 份）+ IG Feed', '全渠道代运营（FB / IG / TikTok / 小红书 / Google 商家 / Waze / Telegram / Lemon8）', 'Meta 广告投放与优化'],
+        note: '原价值 RM16,588。不含广告投放费用、模特/达人费用。',
         options: [
           { name: '全面业务增长套餐', price: 'RM 8,888', unit: '/ 3 个月' },
         ],
@@ -140,8 +140,8 @@ const t: Record<Language, {
         title: 'Full Business Growth Package',
         subtitle: 'The advanced tier after the Social Media Management package — scaled content and full-channel management',
         description: 'Built for established clients ready to scale — significantly more content output and expanded platform coverage (Google Business Profile, Waze, Telegram, Lemon8), paired with ads management for full-scale business growth.',
-        includes: ['6 short videos', '18 professional designs + IG feed', 'Full-channel management (FB/IG/TikTok/XHS/Google Business/Waze/Telegram/Lemon8)', 'Meta ads management & optimisation'],
-        note: 'Original value RM10,888. Excludes ad spend and model/talent fees.',
+        includes: ['1 short video a week (12 over 3 months)', '2 professional designs a week (24 over 3 months) + IG feed', 'Full-channel management (FB/IG/TikTok/XHS/Google Business/Waze/Telegram/Lemon8)', 'Meta ads management & optimisation'],
+        note: 'Original value RM16,588. Excludes ad spend and model/talent fees.',
         options: [
           { name: 'Full Business Growth Package', price: 'RM 8,888', unit: '/ 3 months' },
         ],
@@ -225,8 +225,8 @@ const t: Record<Language, {
         title: 'Pakej Pertumbuhan Perniagaan Penuh',
         subtitle: 'Peringkat lanjutan selepas Pakej Pengurusan Media Sosial — kandungan berskala dan pengurusan penuh saluran',
         description: 'Dibina untuk pelanggan sedia ada yang bersedia berkembang — output kandungan jauh lebih banyak dan liputan platform diperluaskan (Profil Perniagaan Google, Waze, Telegram, Lemon8), digabungkan dengan pengurusan iklan untuk pertumbuhan perniagaan menyeluruh.',
-        includes: ['6 video pendek', '18 reka bentuk profesional + IG feed', 'Pengurusan penuh saluran (FB/IG/TikTok/XHS/Google Business/Waze/Telegram/Lemon8)', 'Pengurusan & pengoptimuman iklan Meta'],
-        note: 'Nilai asal RM10,888. Tidak termasuk belanja iklan dan yuran model/bakat.',
+        includes: ['1 video pendek seminggu (12 dalam 3 bulan)', '2 reka bentuk profesional seminggu (24 dalam 3 bulan) + IG feed', 'Pengurusan penuh saluran (FB/IG/TikTok/XHS/Google Business/Waze/Telegram/Lemon8)', 'Pengurusan & pengoptimuman iklan Meta'],
+        note: 'Nilai asal RM16,588. Tidak termasuk belanja iklan dan yuran model/bakat.',
         options: [
           { name: 'Pakej Pertumbuhan Perniagaan Penuh', price: 'RM 8,888', unit: '/ 3 bulan' },
         ],

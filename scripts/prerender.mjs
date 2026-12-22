@@ -395,7 +395,7 @@ const staticPages = [
 <h2>What each package includes 套餐包含什么</h2>
 <p>The <strong>First Trial Package (RM888)</strong> covers one short video — filming, editing, script and copywriting — plus two professional designs and a Meta Ads foundation setup for one page. Its original value is RM3,100, and it is limited to one use per company director so new clients can judge our standard before committing to anything ongoing. 首次体验套餐每间公司的负责人仅限使用一次。</p>
 <p>The <strong>Social Media Management Package (RM2,888/month)</strong> is the plan most clients run on. It combines one short video and one professional design a week — four and four a month — plus IG feed layout, day-to-day management of one Facebook, Instagram, TikTok and Xiaohongshu page each, and Meta ads management and optimisation. Original value RM7,188. 这是选择最多的方案：内容、代运营、广告投放一体化。</p>
-<p>The <strong>Full Business Growth Package (RM8,888 / 3 months)</strong> scales that up to six short videos and eighteen professional designs, and widens management to Facebook, Instagram, TikTok, Xiaohongshu, Google Business Profile, Waze, Telegram and Lemon8, with Meta ads management throughout. Original value RM10,888.</p>
+<p>The <strong>Full Business Growth Package (RM8,888 / 3 months)</strong> scales that up to one short video and two professional designs a week — twelve and twenty-four across the three months — and widens management to Facebook, Instagram, TikTok, Xiaohongshu, Google Business Profile, Waze, Telegram and Lemon8, with Meta ads management throughout. Original value RM16,588.</p>
 
 <h2>Standalone services 独立服务</h2>
 <p>Not every business wants a monthly commitment. <strong>Ads Management</strong> starts from RM2,000/month across two pages, covering TikTok, Instagram, Facebook and Xiaohongshu. <strong>KOC / KOL influencer marketing</strong> starts from RM3,888 for a package of 10 creators, and RM10,888 for 30 — cross-platform rather than tied to any one app.</p>
@@ -504,7 +504,7 @@ const staticPages = [
 <ul>
 <li><strong>First Trial Package 首次体验套餐 — RM888 / month (one-time)</strong>. One short video including filming, editing, script and copywriting; two professional designs; Meta Ads foundation setup for one page. Original value RM3,100, a saving of RM2,212. Limited to one use per company director.</li>
 <li><strong>Social Media Management Package 社媒管理套餐 — RM2,888 / month</strong>. One short video and one professional design a week, four and four a month, plus IG feed; day-to-day management of one Facebook, Instagram, TikTok and Xiaohongshu page each; Meta ads management and optimisation. Original value RM7,188, a saving of RM4,300.</li>
-<li><strong>Full Business Growth Package 全面业务增长套餐 — RM8,888 / 3 months</strong>. Six short videos; eighteen professional designs plus IG feed; full-channel management across Facebook, Instagram, TikTok, Xiaohongshu, Google Business Profile, Waze, Telegram and Lemon8; Meta ads management and optimisation. Original value RM10,888, a saving of RM2,000.</li>
+<li><strong>Full Business Growth Package 全面业务增长套餐 — RM8,888 / 3 months</strong>. One short video and two professional designs a week, twelve and twenty-four across the three months, plus IG feed; full-channel management across Facebook, Instagram, TikTok, Xiaohongshu, Google Business Profile, Waze, Telegram and Lemon8; Meta ads management and optimisation. Original value RM16,588, a saving of RM7,700.</li>
 </ul>
 
 <h2>Standalone service pricing 独立服务价格</h2>
@@ -663,7 +663,7 @@ if (works.length) {
 <ul>
 <li><strong>First Trial Package 首次体验套餐 — RM888 / month (once per company)</strong>: 1 short video (filming + editing + script + copywriting), 2 professional designs, Meta Ads foundation setup (1 page). Original value RM3,100.</li>
 <li><strong>Social Media Management Package 社媒管理套餐 — RM2,888 / month</strong>: 1 short video and 1 professional design a week (4 and 4 a month) + IG feed, FB / IG / TikTok / XHS management (1 page each), Meta ads management &amp; optimisation. Original value RM7,188.</li>
-<li><strong>Full Business Growth Package 全面业务增长套餐 — RM8,888 / 3 months</strong>: 6 short videos, 18 professional designs + IG feed, full-channel management (FB / IG / TikTok / XHS / Google Business / Waze / Telegram / Lemon8), Meta ads management &amp; optimisation. Original value RM10,888.</li>
+<li><strong>Full Business Growth Package 全面业务增长套餐 — RM8,888 / 3 months</strong>: 1 short video and 2 professional designs a week (12 and 24 across the 3 months) + IG feed, full-channel management (FB / IG / TikTok / XHS / Google Business / Waze / Telegram / Lemon8), Meta ads management &amp; optimisation. Original value RM16,588.</li>
 <li><strong>Ala carte video 单点视频</strong>: RM800 per video, or 10 videos for RM5,000 (RM500 each).</li>
 <li><strong>Ala carte design 单点设计</strong>: RM150 per design, or 10 designs for RM800.</li>
 <li><strong>Ads management 广告投放管理</strong>: from RM2,000 / month across TikTok / IG / FB / XHS.</li>
@@ -783,7 +783,7 @@ ${listPricing}
           itemListElement: [
             ['First Trial Package', '888', '1 short video; 2 professional designs; Meta Ads foundation setup (1 page)'],
             ['Social Media Management Package', '2888', '1 short video and 1 professional design a week (4 and 4 a month) + IG feed; FB / IG / TikTok / XHS management; Meta ads management & optimisation'],
-            ['Full Business Growth Package', '8888', '6 short videos; 18 professional designs + IG feed; full-channel management; Meta ads management & optimisation'],
+            ['Full Business Growth Package', '8888', '1 short video and 2 professional designs a week (12 and 24 across the 3 months) + IG feed; full-channel management; Meta ads management & optimisation'],
             ['10 Videos', '5000', 'Ten short videos produced in one shoot — RM500 per video'],
             ['1 Video', '800', 'Filming, editing, script and copywriting for one short video'],
           ].map(([name, price, description]) => ({

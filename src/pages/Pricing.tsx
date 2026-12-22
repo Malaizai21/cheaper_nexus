@@ -41,11 +41,11 @@ const t: Record<Language, {
         { category: '原价值', value: 'RM7,188（省 RM4,300）' },
       ]},
       { name: '全面业务增长套餐', tagline: '规模化内容 + 全渠道代运营', features: [
-        { category: '视频内容', value: '6 支短视频' },
-        { category: '设计', value: '18 份专业设计 + IG Feed' },
+        { category: '视频内容', value: '每周 1 支（3 个月 12 支）' },
+        { category: '设计', value: '每周 2 份（3 个月 24 份）+ IG Feed' },
         { category: '全渠道代运营', value: 'FB / IG / TikTok / 小红书 / Google 商家 / Waze / Telegram / Lemon8' },
         { category: '广告管理', value: 'Meta 广告投放与优化' },
-        { category: '原价值', value: 'RM10,888（省 RM2,000）' },
+        { category: '原价值', value: 'RM16,588（省 RM7,700）' },
       ]},
     ],
     singleServices: [
@@ -77,11 +77,11 @@ const t: Record<Language, {
         { category: 'Original Value', value: 'RM7,188 (save RM4,300)' },
       ]},
       { name: 'Full Business Growth Package', tagline: 'Scaled Content + Full-Channel Management', features: [
-        { category: 'Video Content', value: '6 short videos' },
-        { category: 'Design', value: '18 professional designs + IG feed' },
+        { category: 'Video Content', value: '1 a week (12 over 3 months)' },
+        { category: 'Design', value: '2 a week (24 over 3 months) + IG feed' },
         { category: 'Full-Channel Management', value: 'FB / IG / TikTok / XHS / Google Business / Waze / Telegram / Lemon8' },
         { category: 'Ads Management', value: 'Meta ads management & optimisation' },
-        { category: 'Original Value', value: 'RM10,888 (save RM2,000)' },
+        { category: 'Original Value', value: 'RM16,588 (save RM7,700)' },
       ]},
     ],
     singleServices: [
@@ -113,11 +113,11 @@ const t: Record<Language, {
         { category: 'Nilai Asal', value: 'RM7,188 (jimat RM4,300)' },
       ]},
       { name: 'Pakej Pertumbuhan Perniagaan Penuh', tagline: 'Kandungan Berskala + Pengurusan Penuh Saluran', features: [
-        { category: 'Kandungan Video', value: '6 video pendek' },
-        { category: 'Reka Bentuk', value: '18 reka bentuk profesional + IG feed' },
+        { category: 'Kandungan Video', value: '1 seminggu (12 dalam 3 bulan)' },
+        { category: 'Reka Bentuk', value: '2 seminggu (24 dalam 3 bulan) + IG feed' },
         { category: 'Pengurusan Penuh Saluran', value: 'FB / IG / TikTok / XHS / Google Business / Waze / Telegram / Lemon8' },
         { category: 'Pengurusan Iklan', value: 'Pengurusan & pengoptimuman iklan Meta' },
-        { category: 'Nilai Asal', value: 'RM10,888 (jimat RM2,000)' },
+        { category: 'Nilai Asal', value: 'RM16,588 (jimat RM7,700)' },
       ]},
     ],
     singleServices: [
