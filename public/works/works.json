@@ -1353,6 +1353,19 @@
       "zh": "中英双语字幕，一支影片打两个语言市场",
       "en": "Bilingual subtitles, one cut for two language markets"
     },
+    "result": {
+      "value": "RM 0.19",
+      "label": {
+        "zh": "每次主页访问成本",
+        "en": "Cost per profile visit"
+      },
+      "period": "2026 年 11 月",
+      "periodEn": "Nov 2026",
+      "note": {
+        "zh": "以主页访问为优化目标投放；同期另有一支纯曝光广告，配合 Quayside Mall Kota Kemuning 的活动档期。主页访问是浅层动作，不等同于询问或成交。",
+        "en": "Optimised for profile visits, with a separate awareness campaign running alongside it for the Quayside Mall Kota Kemuning event dates. A profile visit is a shallow action — it is not an enquiry or a sale."
+      }
+    },
     "summary": {
       "zh": "为 Clayci Art 制作 2 支中英双语短视频：一支拍迷你黏土食物系列，带出与 Tourism Malaysia 联名的 Nasi Lemak DIY 模型与 Quayside Mall Kota Kemuning 的活动档期；另一支以「圣诞礼物送什么」切入，在零售货架前实拍 DIY Christmas 系列。",
       "en": "Two bilingual short videos for Clayci Art: one on the miniature clay food range, carrying the Tourism Malaysia co-branded Nasi Lemak DIY kit and the Quayside Mall Kota Kemuning event dates; the other opening on the Christmas gift question, shot in front of the retail shelf with the DIY Christmas series."
@@ -1415,6 +1428,19 @@
     "highlight": {
       "zh": "中文口播，展馆与活动两条线",
       "en": "Chinese delivery, gallery and event tracks"
+    },
+    "result": {
+      "value": "RM 13.87",
+      "label": {
+        "zh": "每次 WhatsApp 对话成本",
+        "en": "Cost per WhatsApp conversation"
+      },
+      "period": "2026 年 11–12 月",
+      "periodEn": "Nov–Dec 2026",
+      "note": {
+        "zh": "以 WhatsApp 对话为优化目标。这支广告目前仍在投放，数字会继续变动。",
+        "en": "Optimised for WhatsApp conversations. This campaign is still running, so the figure will keep moving."
+      }
     },
     "summary": {
       "zh": "为 AI Robotics Gallery 制作 2 支中文短视频：一支走访 Puchong 展馆，带出机器狗、舞蹈机器人等展品与当月门票优惠；另一支为「孩子王新星选拔大赛」做活动宣传，说明参赛年龄、个人与团体报名费用和报名方式。",
