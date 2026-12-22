@@ -1337,5 +1337,131 @@
     "featured": false,
     "order": 10,
     "cover_thumb": "/works/deluxe-tint/v1-t.webp"
+  },
+  {
+    "slug": "clayci-art",
+    "client_name": "Clayci Art",
+    "industry": {
+      "zh": "手作黏土 DIY 玩具",
+      "en": "DIY Clay Craft Kits"
+    },
+    "services": [
+      "video"
+    ],
+    "cover_image": "/works/clayci-art/v1.jpg",
+    "highlight": {
+      "zh": "中英双语字幕，一支影片打两个语言市场",
+      "en": "Bilingual subtitles, one cut for two language markets"
+    },
+    "summary": {
+      "zh": "为 Clayci Art 制作 2 支中英双语短视频：一支拍迷你黏土食物系列，带出与 Tourism Malaysia 联名的 Nasi Lemak DIY 模型与 Quayside Mall Kota Kemuning 的活动档期；另一支以「圣诞礼物送什么」切入，在零售货架前实拍 DIY Christmas 系列。",
+      "en": "Two bilingual short videos for Clayci Art: one on the miniature clay food range, carrying the Tourism Malaysia co-branded Nasi Lemak DIY kit and the Quayside Mall Kota Kemuning event dates; the other opening on the Christmas gift question, shot in front of the retail shelf with the DIY Christmas series."
+    },
+    "challenge": {
+      "zh": "",
+      "en": ""
+    },
+    "approach": {
+      "zh": "两支都压中英双语字幕，中文与英文受众共用同一支影片，不必分开剪两版。产品影片用「WAIT… YOU CAN MAKE THIS?!」反问开场，先把成品摆出来，再回头讲怎么做；零售影片直接站在货架前出镜，把礼物情境、系列款式和实际售价放在同一个镜头里。",
+      "en": "Both carry Chinese and English subtitles, so one cut serves both audiences instead of two edits. The product video opens on a question — “WAIT… YOU CAN MAKE THIS?!” — showing the finished piece first and working backwards to how it is made. The retail video is shot standing at the shelf, putting the gift occasion, the range and the actual price in the same frame."
+    },
+    "deliverables": {
+      "zh": [
+        "2 支中英双语短视频（产品系列 + 零售现场）"
+      ],
+      "en": [
+        "2 bilingual short videos (product range + in-store)"
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "/works/clayci-art/v1.mp4",
+        "width": 540,
+        "height": 960,
+        "ratio": "9:16",
+        "poster": "/works/clayci-art/v1.jpg",
+        "duration": 32,
+        "thumb": "/works/clayci-art/v1-t.webp",
+        "wall": "/works/clayci-art/v1-w.webp"
+      },
+      {
+        "type": "video",
+        "src": "/works/clayci-art/v2.mp4",
+        "width": 540,
+        "height": 960,
+        "ratio": "9:16",
+        "poster": "/works/clayci-art/v2.jpg",
+        "duration": 16,
+        "thumb": "/works/clayci-art/v2-t.webp",
+        "wall": "/works/clayci-art/v2-w.webp"
+      }
+    ],
+    "featured": false,
+    "order": 11,
+    "cover_thumb": "/works/clayci-art/v1-t.webp"
+  },
+  {
+    "slug": "ai-robotics-gallery",
+    "client_name": "AI Robotics Gallery",
+    "industry": {
+      "zh": "机器人展馆与亲子体验",
+      "en": "Robotics Gallery & Family Attraction"
+    },
+    "services": [
+      "video"
+    ],
+    "cover_image": "/works/ai-robotics-gallery/v1.jpg",
+    "highlight": {
+      "zh": "中文口播，展馆与活动两条线",
+      "en": "Chinese delivery, gallery and event tracks"
+    },
+    "summary": {
+      "zh": "为 AI Robotics Gallery 制作 2 支中文短视频：一支走访 Puchong 展馆，带出机器狗、舞蹈机器人等展品与当月门票优惠；另一支为「孩子王新星选拔大赛」做活动宣传，说明参赛年龄、个人与团体报名费用和报名方式。",
+      "en": "Two Chinese-language short videos for AI Robotics Gallery: a walkthrough of the Puchong gallery covering the robot dog, the dancing robot and that month’s ticket offer; and a promo for the Talent Search competition, laying out the age range, the individual and group entry fees and how to register."
+    },
+    "challenge": {
+      "zh": "",
+      "en": ""
+    },
+    "approach": {
+      "zh": "展馆影片用第一人称走访来拍，边走边看，把展品、现场餐饮和票价优惠串成一条动线，观众跟着镜头就等于逛了一遍；活动影片则把年龄门槛、报名费和截止日期直接压在画面上，看完不用再私讯问一轮。",
+      "en": "The gallery video is shot as a first-person walkthrough, threading the exhibits, the on-site food and the ticket offer into one route so the viewer effectively tours the place. The event video puts the age range, the entry fee and the closing date on screen as text, so nobody has to message to ask."
+    },
+    "deliverables": {
+      "zh": [
+        "2 支中文短视频（展馆走访 + 活动宣传）"
+      ],
+      "en": [
+        "2 Chinese-language short videos (gallery walkthrough + event promo)"
+      ]
+    },
+    "media": [
+      {
+        "type": "video",
+        "src": "/works/ai-robotics-gallery/v1.mp4",
+        "width": 540,
+        "height": 960,
+        "ratio": "9:16",
+        "poster": "/works/ai-robotics-gallery/v1.jpg",
+        "duration": 79,
+        "thumb": "/works/ai-robotics-gallery/v1-t.webp",
+        "wall": "/works/ai-robotics-gallery/v1-w.webp"
+      },
+      {
+        "type": "video",
+        "src": "/works/ai-robotics-gallery/v2.mp4",
+        "width": 540,
+        "height": 960,
+        "ratio": "9:16",
+        "poster": "/works/ai-robotics-gallery/v2.jpg",
+        "duration": 57,
+        "thumb": "/works/ai-robotics-gallery/v2-t.webp",
+        "wall": "/works/ai-robotics-gallery/v2-w.webp"
+      }
+    ],
+    "featured": false,
+    "order": 12,
+    "cover_thumb": "/works/ai-robotics-gallery/v1-t.webp"
   }
 ]
